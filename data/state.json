@@ -1,6 +1,6 @@
 {
   "global": {
-    "last_success_at": "2026-11-29T00:14:35.170Z"
+    "last_success_at": "2026-11-30T01:08:56.798Z"
   },
   "repos": {
     "colbymchenry/codegraph": {
@@ -18,14 +18,14 @@
     "NousResearch/hermes-agent": {
       "full_name": "NousResearch/hermes-agent",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 461361573,
-      "last_notified_release_published_at": "2026-11-28T07:57:17Z"
+      "last_notified_release_id": 462482447,
+      "last_notified_release_published_at": "2026-11-29T17:32:49Z"
     },
     "liliMozi/openhanako": {
       "full_name": "liliMozi/openhanako",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 437482208,
-      "last_notified_release_published_at": "2026-11-07T09:51:28Z"
+      "last_notified_release_id": 462094147,
+      "last_notified_release_published_at": "2026-11-29T05:27:45Z"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -48,8 +48,8 @@
     "NeuralNomadsAI/CodeNomad": {
       "full_name": "NeuralNomadsAI/CodeNomad",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 461734472,
-      "last_notified_release_published_at": "2026-11-28T17:33:44Z"
+      "last_notified_release_id": 462200990,
+      "last_notified_release_published_at": "2026-11-29T08:31:20Z"
     },
     "luestr/ProxyResource": {
       "full_name": "luestr/ProxyResource",
@@ -108,8 +108,8 @@
     "anomalyco/opencode": {
       "full_name": "anomalyco/opencode",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 458818306,
-      "last_notified_release_published_at": "2026-11-26T00:59:05Z"
+      "last_notified_release_id": 462612441,
+      "last_notified_release_published_at": "2026-11-29T19:38:33Z"
     },
     "openchamber/openchamber": {
       "full_name": "openchamber/openchamber",
@@ -162,8 +162,8 @@
     "thedotmack/claude-mem": {
       "full_name": "thedotmack/claude-mem",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 459886480,
-      "last_notified_release_published_at": "2026-11-26T20:45:45Z"
+      "last_notified_release_id": 462759474,
+      "last_notified_release_published_at": "2026-11-29T23:50:38Z"
     },
     "luongnv89/claude-howto": {
       "full_name": "luongnv89/claude-howto",
@@ -204,8 +204,8 @@
     "farion1231/cc-switch": {
       "full_name": "farion1231/cc-switch",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 460801154,
-      "last_notified_release_published_at": "2026-11-27T15:51:55Z"
+      "last_notified_release_id": 462514696,
+      "last_notified_release_published_at": "2026-11-29T17:04:49Z"
     },
     "anthropics/skills": {
       "full_name": "anthropics/skills",
@@ -276,8 +276,8 @@
     "KunAgent/Kun": {
       "full_name": "KunAgent/Kun",
       "tracked_since": "2026-06-11T05:25:14.602Z",
-      "last_notified_release_id": 455980419,
-      "last_notified_release_published_at": "2026-11-23T21:02:21Z"
+      "last_notified_release_id": 462139098,
+      "last_notified_release_published_at": "2026-11-29T07:15:35Z"
     },
     "CloakHQ/CloakBrowser": {
       "full_name": "CloakHQ/CloakBrowser",
@@ -402,8 +402,8 @@
     "binaricat/Netcatty": {
       "full_name": "binaricat/Netcatty",
       "tracked_since": "2026-07-22T04:13:15.231Z",
-      "last_notified_release_id": 461242020,
-      "last_notified_release_published_at": "2026-11-28T02:25:38Z"
+      "last_notified_release_id": 462000260,
+      "last_notified_release_published_at": "2026-11-29T01:49:46Z"
     },
     "byJoey/Actions-bbr-v3": {
       "full_name": "byJoey/Actions-bbr-v3",
@@ -564,8 +564,8 @@
     "jlcodes99/cockpit-tools": {
       "full_name": "jlcodes99/cockpit-tools",
       "tracked_since": "2026-09-06T21:05:47.982Z",
-      "last_notified_release_id": 460559569,
-      "last_notified_release_published_at": "2026-11-27T13:26:12Z"
+      "last_notified_release_id": 462572713,
+      "last_notified_release_published_at": "2026-11-29T19:57:01Z"
     },
     "aoaostar/legado": {
       "full_name": "aoaostar/legado",
