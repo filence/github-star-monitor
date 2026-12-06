@@ -1,6 +1,6 @@
 {
   "global": {
-    "last_success_at": "2026-12-05T01:35:16.776Z"
+    "last_success_at": "2026-12-06T00:47:45.660Z"
   },
   "repos": {
     "colbymchenry/codegraph": {
@@ -24,8 +24,8 @@
     "liliMozi/openhanako": {
       "full_name": "liliMozi/openhanako",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 469469505,
-      "last_notified_release_published_at": "2026-12-04T17:50:58Z"
+      "last_notified_release_id": 470190143,
+      "last_notified_release_published_at": "2026-12-05T09:45:26Z"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -48,8 +48,8 @@
     "NeuralNomadsAI/CodeNomad": {
       "full_name": "NeuralNomadsAI/CodeNomad",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 469459213,
-      "last_notified_release_published_at": "2026-12-04T20:26:14Z"
+      "last_notified_release_id": 470643596,
+      "last_notified_release_published_at": "2026-12-05T22:33:00Z"
     },
     "luestr/ProxyResource": {
       "full_name": "luestr/ProxyResource",
@@ -78,8 +78,8 @@
     "BigPizzaV3/CodexPlusPlus": {
       "full_name": "BigPizzaV3/CodexPlusPlus",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 469226306,
-      "last_notified_release_published_at": "2026-12-04T14:07:30Z"
+      "last_notified_release_id": 470638343,
+      "last_notified_release_published_at": "2026-12-05T20:47:56Z"
     },
     "tanweai/pua": {
       "full_name": "tanweai/pua",
@@ -132,14 +132,14 @@
     "router-for-me/CLIProxyAPI": {
       "full_name": "router-for-me/CLIProxyAPI",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 468744533,
-      "last_notified_release_published_at": "2026-12-04T05:49:11Z"
+      "last_notified_release_id": 470508924,
+      "last_notified_release_published_at": "2026-12-05T17:23:34Z"
     },
     "code-yeongyu/oh-my-openagent": {
       "full_name": "code-yeongyu/oh-my-openagent",
       "tracked_since": "2026-05-28T08:26:51.318Z",
-      "last_notified_release_id": 469478002,
-      "last_notified_release_published_at": "2026-12-04T17:17:41Z"
+      "last_notified_release_id": 470024941,
+      "last_notified_release_published_at": "2026-12-05T04:40:26Z"
     },
     "clash-verge-rev/clash-verge-rev": {
       "full_name": "clash-verge-rev/clash-verge-rev",
@@ -480,8 +480,8 @@
     "deepseek-ai/deepseek-harness": {
       "full_name": "deepseek-ai/deepseek-harness",
       "tracked_since": "2026-08-15T02:10:43.744Z",
-      "last_notified_release_id": 461548522,
-      "last_notified_release_published_at": "2026-11-28T12:36:49Z"
+      "last_notified_release_id": 470379072,
+      "last_notified_release_published_at": "2026-12-05T14:16:33Z"
     },
     "pmman289/link42": {
       "full_name": "pmman289/link42",
@@ -564,8 +564,8 @@
     "jlcodes99/cockpit-tools": {
       "full_name": "jlcodes99/cockpit-tools",
       "tracked_since": "2026-09-06T21:05:47.982Z",
-      "last_notified_release_id": 467936815,
-      "last_notified_release_published_at": "2026-12-03T16:48:12Z"
+      "last_notified_release_id": 470297596,
+      "last_notified_release_published_at": "2026-12-05T13:45:29Z"
     },
     "aoaostar/legado": {
       "full_name": "aoaostar/legado",
@@ -576,8 +576,8 @@
     "EKKOLearnAI/ekko-studio": {
       "full_name": "EKKOLearnAI/ekko-studio",
       "tracked_since": "2026-09-22T21:49:40.302Z",
-      "last_notified_release_id": 469058530,
-      "last_notified_release_published_at": "2026-12-04T11:17:56Z"
+      "last_notified_release_id": 470246647,
+      "last_notified_release_published_at": "2026-12-05T11:03:27Z"
     },
     "codewhale-hq/Codewhale": {
       "full_name": "codewhale-hq/Codewhale",
@@ -606,14 +606,32 @@
     "elviscjn-cjn/antigravity-context-viewer": {
       "full_name": "elviscjn-cjn/antigravity-context-viewer",
       "tracked_since": "2026-11-26T02:03:26.782Z",
-      "last_notified_release_id": 469234474,
-      "last_notified_release_published_at": "2026-12-04T13:58:29Z"
+      "last_notified_release_id": 470584626,
+      "last_notified_release_published_at": "2026-12-05T19:05:54Z"
     },
     "Anarcadia/chuanban-antigravity-theme-patch": {
       "full_name": "Anarcadia/chuanban-antigravity-theme-patch",
       "tracked_since": "2026-12-03T20:04:44.262Z",
-      "last_notified_release_id": 469179754,
-      "last_notified_release_published_at": "2026-12-04T13:10:49Z"
+      "last_notified_release_id": 470393706,
+      "last_notified_release_published_at": "2026-12-05T14:37:46Z"
+    },
+    "WhiteBr1ck/agy-powertools": {
+      "full_name": "WhiteBr1ck/agy-powertools",
+      "tracked_since": "2026-12-06T00:47:45.660Z",
+      "last_notified_release_id": null,
+      "last_notified_release_published_at": null
+    },
+    "chigwell/telegram-mcp": {
+      "full_name": "chigwell/telegram-mcp",
+      "tracked_since": "2026-12-06T00:47:45.660Z",
+      "last_notified_release_id": null,
+      "last_notified_release_published_at": null
+    },
+    "RMvdesi/obsidian-prism": {
+      "full_name": "RMvdesi/obsidian-prism",
+      "tracked_since": "2026-12-06T00:47:45.660Z",
+      "last_notified_release_id": null,
+      "last_notified_release_published_at": null
     }
   }
 }
